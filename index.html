@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ShopSmart Pro</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero">
+
+    <h1>🛍 ShopSmart Pro</h1>
+
+    <p>
+        Discover Amazing Products, Filter, Search,
+        Sort & Save Favorites
+    </p>
+
+</header>
+
+<section class="controls">
+
+    <input
+        type="text"
+        id="search"
+        placeholder="🔍 Search Product">
+
+    <select id="category">
+        <option value="all">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Fashion">Fashion</option>
+        <option value="Books">Books</option>
+    </select>
+
+    <select id="sort">
+        <option value="default">Sort By</option>
+        <option value="low">Price Low → High</option>
+        <option value="high">Price High → Low</option>
+    </select>
+
+</section>
+
+<section id="products" class="products"></section>
+
+<h2 class="fav-title">
+⭐ My Favorites
+</h2>
+
+<section id="favorites" class="products"></section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
